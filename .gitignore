@@ -60,3 +60,97 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+
+# ========================================
+# Bell - Custom Ignore Rules
+# ========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcarchive
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+Secrets.swift
+Secrets.xcconfig
+*.pem
+*.key
+*.p12
+*.p8
+*.cer
+*.mobileprovision
+*.provisionprofile
+
+# SideStore
+*.mobiledevicepairing
+*.pairing
+*.pairingfile
+pairingFile.plist
+SideStoreData/
+
+# Local database
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.store
+*.store-*
+
+# Personal media files
+*.mp3
+*.m4a
+*.aac
+*.wav
+*.flac
+*.alac
+*.aiff
+*.ogg
+*.opus
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.webm
+*.avi
+
+# Personal application data
+/LocalData/
+/PersonalMedia/
+/Backups/
+/Downloads/
+/Exports/
+/Recovery/
+/Private/
+/UserData/
+
+# Browser private data
+cookies.json
+cookies.txt
+Cookies.binarycookies
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+*.bak
+/tmp/
+/logs/
+
+# IDE
+.idea/
+.vscode/
